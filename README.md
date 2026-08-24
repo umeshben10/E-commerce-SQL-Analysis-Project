@@ -4,4 +4,9 @@ E-Commerce Sales Analysis using SQL Server — An end-to-end SQL project analyzi
 
 [E-Commerce Project Query and Output.pdf](https://github.com/user-attachments/files/31386307/E-Commerce.Project.Query.and.Output.pdf)
 
-<img width="1180" height="376" alt="Worst-Selling Category" src="https://github.com/user-attachments/assets/ea10eab3-ec7d-44b9-97bf-5f2048ead26a" />
+
+
+<img width="1153" height="624" alt="Which Customers purchase repeatedly" src="https://github.com/user-attachments/assets/47d9f484-a0db-4c18-ae91-aa5cb53bad09" />
+
+
+<img width="854" height="612" alt="Which customers have never placed an order" src="https://github.com/user-attachments/assets/612642ab-d553-4087-a7d0-f64d9f55e72e" />
